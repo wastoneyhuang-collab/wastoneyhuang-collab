@@ -55,7 +55,8 @@
 
 | 项目 | 简介 | 技术栈 |
 | --- | --- | --- |
-| **[kindle-board-toolkit](https://github.com/wastoneyhuang-collab/kindle-board-toolkit)** | 将闲置 Kindle 第 10 代青春版改造成 800×600 低功耗电子墨水屏桌面看板：包含服务端渲染、统一桌面控制台、KOReader Lua 触摸插件与局域网 UDP 自动发现 | `Python` `Pillow` `Lua` `Tkinter` `PowerShell` |
+| **[kindle-board-toolkit](https://github.com/wastoneyhuang-collab/kindle-board-toolkit)** | 将闲置 Kindle 第 10 代青春版改造成 800×600 低功耗电子墨水屏桌面看板：包含服务端渲染、统一桌面控制台、KOReader Lua 插件、局域网 UDP 自动发现与 3D 打印固定插槽 | `Python` `Lua` `Tkinter` `SolidWorks` |
+| **[worx-wx242-extension-tray](https://github.com/wastoneyhuang-collab/worx-wx242-extension-tray)** | *(WIP 原型迭代中)* 为威克士 WX242 电动螺丝刀设计的拓展零件槽，支持拓展多个六角精密批头、1 支精密螺丝刀柄与 2 支钻头（支持网页 3D 预览） | `SolidWorks` `3D Printing` `STL` |
 
 > 更多嵌入式与软硬件小项目正在持续整理上传中……
 
