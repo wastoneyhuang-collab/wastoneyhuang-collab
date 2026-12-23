@@ -7,10 +7,12 @@
 
 <h3>电子信息工程大二在读 · 正在一步步探索嵌入式与软硬件结合的世界</h3>
 
-喜欢动手折腾身边的硬件，把闲置设备改成真正顺手的小工具。<br/>
-一边补课打基础，一边用真实的小项目记录成长。
+喜欢动手折腾身边的硬件，记录平时做的一些小工具和结构件。
 
 <p>
+  <a href="https://wastoney.com">
+    <img src="https://img.shields.io/badge/Website-wastoney.com-009688?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
   <a href="mailto:wastoneyhuang@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-wastoneyhuang%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -27,7 +29,8 @@
 
 - **专业与年级**：电子信息工程（大二在读）
 - **探索方向**：嵌入式开发、软硬件交互、桌面效率小工具
-- **当前状态**：持续打牢 C 语言、微机原理与底层基础，同时折腾一些有意思的开源小项目
+- **当前状态**：正常上课，课余做点自己用得上的小东西
+- **个人网站**：[wastoney.com](https://wastoney.com)
 - **兴趣关键词**：硬件改造 / 电子墨水屏 / 自动化工具 / 3D 结构建模
 
 ---
